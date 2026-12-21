@@ -15,8 +15,21 @@
     },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "submodule": "submodule"
       }
+    },
+    "submodule": {
+      "flake": false,
+      "locked": {
+        "path": "submodule",
+        "type": "path"
+      },
+      "original": {
+        "path": "submodule",
+        "type": "path"
+      },
+      "parent": []
     }
   },
   "root": "root",
